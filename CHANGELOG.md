@@ -6,6 +6,10 @@ The project follows Semantic Versioning. GitHub Releases are the source of publi
 
 ## Unreleased
 
+## v3.1.0 - 2026-11-29
+
+- Released alongside Starcat Direct 1.9.8-beta.1. No CLI behavior changes since v3.0.0; tools and resources continue to be discovered from the connected Starcat app.
+
 ## v3.0.0 - 2026-11-23
 
 - **Breaking:** CLI v3 connects to the Starcat app over HTTP. Pairing now requires an HTTP-enabled app; upgrade the App and CLI together for remote connections. Run `starcat doctor` to verify an existing pairing and migrate a saved HTTPS address with its device token.
